@@ -54,13 +54,4 @@ yesBtn.addEventListener('click', () => {
 });
 
 
-  for (let i = 0; i < 12; i++) {
-	const heart = document.createElement('div');
-	heart.className = 'heart';
-	heart.style.left = `${Math.random() * 100 - 50}px`;
-	heart.style.top = `${Math.random() * 40 - 20}px`;
-	heart.style.animationDelay = `${Math.random() * 0.3}s`;
-	heartsContainer.appendChild(heart);
-	setTimeout(() => heart.remove(), 2000);
-  }
 }
