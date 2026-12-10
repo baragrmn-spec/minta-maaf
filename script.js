@@ -6,7 +6,7 @@ const apologyText = document.getElementById('apologyText');
 const yesBtn = document.getElementById('yesBtn');
 const noBtn = document.getElementById('noBtn');
 const popup = document.getElementById('popup');
-const heartsContainer = document.getElementById('hearts');
+const heartsContainer = document.getElementById('');
 const popupTitle = document.getElementById('popupTitle');
 const popupMsg = document.getElementById('popupMsg');
 
@@ -25,7 +25,7 @@ submitName.addEventListener('click', () => {
   apologyCard.style.display = 'block';
 
   const apologyTitle = apologyCard.querySelector('h1');
-  apologyTitle.textContent = `${nickname}, aku minta maaf 🥺💖`;
+  apologyTitle.textContent = `${nickname}, aku minta maaf 🥺`;
 
   apologyText.innerHTML = `Aku gak bermaksud bikin kamu kesel.<br>Maafin aku, ya? 😢`;
 });
@@ -41,9 +41,9 @@ noBtn.addEventListener('click', () => {
 
 yesBtn.addEventListener('click', () => {
   popup.classList.add('active');
-  popupTitle.textContent = `Makasih ya, ${nickname} 💕`;
+  popupTitle.textContent = `Makasih ya, ${nickname} `;
   popupMsg.textContent = `Aku janji gak bakal bikin kamu kesel lagi 🥺✨`;
-  generateHearts();
+ 
   setTimeout(() => {
 	popup.classList.remove('active');
 	noScale = 1;
@@ -53,7 +53,7 @@ yesBtn.addEventListener('click', () => {
   }, 5000);
 });
 
-function generateHearts() {
+
   for (let i = 0; i < 12; i++) {
 	const heart = document.createElement('div');
 	heart.className = 'heart';
